@@ -14,7 +14,7 @@ This repository represents my continuous learning journey in Data Science and Ma
 
 ## Technologies & Tools
 
-\<p>
+\<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" />
@@ -53,7 +53,11 @@ This repository represents my continuous learning journey in Data Science and Ma
 
 ## Learning Journey
 
-\<p>   \<img src="[https://img.shields.io/badge/Learning-Data%20Science-blue?style=flat-square](https://img.shields.io/badge/Learning-Data%20Science-blue?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Focus-Machine%20Learning-orange?style=flat-square](https://img.shields.io/badge/Focus-Machine%20Learning-orange?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Approach-Hands--On%20Practice-success?style=flat-square](https://img.shields.io/badge/Approach-Hands--On%20Practice-success?style=flat-square)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Learning-Data%20Science-blue?style=flat-square](https://img.shields.io/badge/Learning-Data%20Science-blue?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Machine%20Learning-orange?style=flat-square](https://img.shields.io/badge/Focus-Machine%20Learning-orange?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Approach-Hands--On%20Practice-success?style=flat-square](https://img.shields.io/badge/Approach-Hands--On%20Practice-success?style=flat-square)" />
+\</p>
 
 My learning journey focuses on:
 
@@ -74,7 +78,14 @@ My learning journey focuses on:
 
 ## Connect With Me
 
-\<p>   \<a href="[https://github.com/Shinde072707](https://github.com/Shinde072707)">     \<img src="[https://img.shields.io/badge/GitHub-Shinde072707-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Shinde072707-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.kaggle.com/shindeshubhamgajanan](https://www.kaggle.com/shindeshubhamgajanan)">     \<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Shinde072707](https://github.com/Shinde072707)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Shinde072707-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Shinde072707-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.kaggle.com/shindeshubhamgajanan](https://www.kaggle.com/shindeshubhamgajanan)">
+&#x20;   \<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
